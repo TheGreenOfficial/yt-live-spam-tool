@@ -13,7 +13,6 @@
 
     const wrapper = document.createElement("div");
         document.body.appendChild(wrapper);
-        wrapper.style.display = "none";
 
     if (location.pathname.startsWith('/live_chat')) {
  if (!location.pathname.startsWith('/live_chat')) return;
